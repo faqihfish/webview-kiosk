@@ -771,9 +771,16 @@ fun WebviewScreen(navController: NavController) {
                                     userSettings,
                                 )
                             }
-                            addView(
-                                webView.apply {
-                                    customLoadUrl(initialUrl)
+                     addView(
+    webView.apply {
+        addJavascriptInterface(
+            DashboardTtsBridge(ctx),
+            "TirawanTTS"
+        )
+
+        customLoadUrl(initialUrl)
+    }
+)
                                 },
                             )
                         }
