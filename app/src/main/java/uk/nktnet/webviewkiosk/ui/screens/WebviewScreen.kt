@@ -780,7 +780,6 @@ fun WebviewScreen(navController: NavController) {
 
         customLoadUrl(initialUrl)
     }
-)
                                 },
                             )
                         }
